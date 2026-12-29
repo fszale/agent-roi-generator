@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Factory data check: Sample Stamping Co.</title>
+<style>
+@page { size: letter; margin: 0 }
+* { box-sizing: border-box; margin: 0 }
+body { font: 13px/1.4 Inter, system-ui, "Segoe UI", sans-serif; color: #0E1320; background: #F4F1EC;
+  -webkit-print-color-adjust: exact; print-color-adjust: exact }
+.page { width: 816px; margin: 0 auto; background: #F4F1EC }
+header { background: #0E1320; color: #F4F1EC; padding: 20px 40px; display: flex; justify-content: space-between; align-items: center; gap: 24px }
+h1 { font-size: 21px; line-height: 1.2 }
+header p { color: #C9C6BF; margin-top: 3px }
+.pill { font: 600 11px/1 "JetBrains Mono", ui-monospace, monospace; color: #0E1320; background: #F4F1EC; border-radius: 99px; padding: 8px 13px; white-space: nowrap }
+main { padding: 18px 40px 14px }
+h2 { font: 600 11px/1.3 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .06em; text-transform: uppercase; color: #B4460F; margin: 0 0 7px }
+section { margin-bottom: 15px }
+.card { background: #fff; border: 1px solid #E2DFD8; border-radius: 10px; padding: 14px 16px }
+.muted { color: #575D69 }
+.mono { font-family: "JetBrains Mono", ui-monospace, monospace; font-variant-numeric: tabular-nums }
+footer { background: #0E1320; color: #F4F1EC; padding: 13px 40px; display: flex; justify-content: space-between; align-items: center; gap: 20px }
+footer a { color: #FF9A62; font-weight: 600 }
+table { border-collapse: collapse; width: 100% }
+th { text-align: left; font-weight: 600; font-size: 11px; color: #575D69; padding: 0 10px 5px 0 }
+td { border-top: 1px solid #E2DFD8; padding: 6px 10px 6px 0; vertical-align: top }
+
+.page { min-height: 1056px; display: flex; flex-direction: column }
+main { flex: 1 }
+h3 { font-size: 14px; line-height: 1.3 }
+.top { display: flex; gap: 20px; align-items: center }
+.score { background: #fff; border: 1px solid #E2DFD8; border-radius: 10px; padding: 9px 20px 10px; text-align: center; font-size: 11px; color: #575D69; white-space: nowrap }
+.big { font-size: 50px; font-weight: 700; line-height: 1.05; color: #0E1320 }
+.stage { font-size: 20px }
+.lead { font-size: 14.5px; margin-top: 3px }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
+.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px }
+.meter { position: relative; height: 14px; margin: 9px 0 8px; background: #EFEDE8; border-radius: 4px; overflow: hidden }
+.meter i { position: absolute; inset: 0 auto 0 0; border-right: 2px solid #fff }
+.today { background: #255E94 } .after { background: #7FB0DC } .next { background: #CFE1F1 }
+dl { display: flex; justify-content: space-between; gap: 8px; margin-bottom: 7px }
+dt { font-size: 11px; color: #575D69 } dd { margin: 0; font-weight: 700; font-size: 17px }
+.key { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 5px }
+.num { text-align: right; white-space: nowrap; padding-right: 22px }
+.issues td:first-child { width: 47% }
+.stat { font-size: 20px; font-weight: 700; line-height: 1.2; margin-bottom: 3px }
+.callout { margin-top: 9px }
+.last { margin-bottom: 0; gap: 28px }
+.bar { display: grid; grid-template-columns: 188px 1fr 26px; gap: 8px; align-items: center; margin-bottom: 5px; font-size: 12px }
+.bar .mono { text-align: right; font-weight: 600 }
+.track { height: 9px; background: #E2DFD8; border-radius: 4px; overflow: hidden }
+.track i { display: block; height: 100%; background: #255E94; border-radius: 0 4px 4px 0 }
+ul { padding-left: 15px; font-size: 12px } li { margin-bottom: 2px }
+</style>
+</head>
+<body><div class="page">
+<header>
+<div><h1>Factory data check</h1><p>Sample Stamping Co. · Aug 31, 2026 to Nov 29, 2026 · 1,548 records</p></div>
+<span class="pill">MADE-UP DATA, NOT A REAL PLANT</span>
+</header>
+<main>
+<section class="top">
+<div class="score"><div class="mono big">64</div><div class="mono">out of 100</div></div>
+<div><h3 class="stage">Usable with cleanup</h3>
+<p class="lead">Good enough to start with. Not good enough to trust yet. You can explain <b>49%</b> of your scrap and <b>47%</b> of your machine stops. For the rest, the part, job, machine, time or reason is missing or doesn’t match.</p></div>
+</section>
+
+<section><h2>What you can see, and what cleanup adds</h2>
+<div class="two">
+<div class="card">
+<h3>Scrap you can explain</h3>
+<div class="meter" role="img" aria-label="49% today, 65% after cleanup, about 93% on new entries">
+<i class="next" style="width:92.9%"></i><i class="after" style="width:64.6%"></i><i class="today" style="width:48.6%"></i></div>
+<dl><div><dt><b class="key today"></b>Today</dt><dd>49%</dd></div>
+<div><dt><b class="key after"></b>After cleanup</dt><dd>65%</dd></div>
+<div><dt><b class="key next"></b>New entries, fields required</dt><dd>~93%</dd></div></dl>
+<p class="muted">Explained means we know the part, the job and a real reason. Biggest known cause once cleaned: <b>burr, $6,500 a month</b>.</p>
+</div>
+<div class="card">
+<h3>Machine stops you can explain</h3>
+<div class="meter" role="img" aria-label="47% today, 58% after cleanup, about 92% on new entries">
+<i class="next" style="width:91.7%"></i><i class="after" style="width:58.4%"></i><i class="today" style="width:47.4%"></i></div>
+<dl><div><dt><b class="key today"></b>Today</dt><dd>47%</dd></div>
+<div><dt><b class="key after"></b>After cleanup</dt><dd>58%</dd></div>
+<div><dt><b class="key next"></b>New entries, fields required</dt><dd>~92%</dd></div></dl>
+<p class="muted">Explained means we know the machine, how long, and a real reason. <b>65 stops</b> have no usable length, so logged downtime is too low.</p>
+</div>
+</div></section>
+
+<section><h2>Top 5 problems, by the time they cost</h2>
+<table class="issues"><thead><tr><th>Problem</th><th class="num">How many</th><th>Do this</th></tr></thead><tbody>
+<tr><td><b>Scrap with no reason, or just “Other”</b></td>
+<td class="num"><b class="mono">175</b> <span class="muted">(27%)</span></td><td>Make reason a required pick-list at the press.</td></tr>
+<tr><td><b>Machine stops with no real reason</b></td>
+<td class="num"><b class="mono">114</b> <span class="muted">(30%)</span></td><td>Pick from a short list before restart.</td></tr>
+<tr><td><b>Part numbers that don’t match the part master</b></td>
+<td class="num"><b class="mono">196</b> <span class="muted">(18%)</span></td><td>Match automatically, then lock the format.</td></tr>
+<tr><td><b>Scrap with no job number</b></td>
+<td class="num"><b class="mono">69</b> <span class="muted">(11%)</span></td><td>Scan the job traveler when logging scrap.</td></tr>
+<tr><td><b>Scrap logged to a job that doesn’t exist</b></td>
+<td class="num"><b class="mono">29</b> <span class="muted">(5%)</span></td><td>Check the number against open jobs at entry.</td></tr>
+</tbody></table></section>
+
+<section><h2>What cleanup is worth</h2>
+<div class="three">
+<div class="card"><div class="stat">7 to 16 hours</div>
+<p>back every month from not chasing bad records. That’s $300 to $700 of time.</p></div>
+<div class="card"><div class="stat">$13,500</div>
+<p>of scrap a month has no usable cause today, out of $27,100. Cleanup cuts that to $9,400.</p></div>
+<div class="card"><div class="stat">About 60 hours</div>
+<p>of one-time work, spread across your team. Pays back in 4 to 9 months on hours alone.</p></div>
+</div>
+<p class="callout"><b>The hours are the small prize.</b> The bigger one is knowing where scrap money goes. That’s visibility, not savings.</p>
+</section>
+
+<section class="two last">
+<div><h2>Score by area</h2>
+<div class="bar"><span>Reasons you can act on</span><span class="track"><i style="width:47%"></i></span><span class="mono">47</span></div>
+<div class="bar"><span>Records match across files</span><span class="track"><i style="width:73%"></i></span><span class="mono">73</span></div>
+<div class="bar"><span>Nothing key left blank</span><span class="track"><i style="width:70%"></i></span><span class="mono">70</span></div>
+<div class="bar"><span>Numbers and dates make sense</span><span class="track"><i style="width:64%"></i></span><span class="mono">64</span></div>
+<div class="bar"><span>No double entries</span><span class="track"><i style="width:69%"></i></span><span class="mono">69</span></div>
+</div>
+<div><h2>Assumptions. Change them to yours</h2>
+<ul>
+<li>An hour of staff time costs <b>$45</b>, wages plus benefits.</li>
+<li>Someone chases <b>30% to 70%</b> of bad records today.</li>
+<li>Chasing one takes <b>1 to 15 minutes</b>, by problem.</li>
+<li>Each fix closes <b>80%</b> of the gap it targets.</li>
+<li>Outside help isn’t in the one-time hours.</li>
+<li>1,375 scrapped pieces have no cost and count as $0.</li>
+</ul></div>
+</section>
+</main>
+<footer><span>Rule-based check. No AI guessed any of these numbers.</span><a href="https://crm.solidcage.com/widget/bookings/filip-szalewicz-fractional-cto-calendar-vfs0lblxh">Book a session with Filip · solidcage.com</a></footer>
+</div></body>
+</html>

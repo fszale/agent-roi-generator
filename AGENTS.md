@@ -18,6 +18,7 @@ Before changing **any file**, read in this exact order:
 If your change touches scoring, you must read
 `.agents/skills/roi-scoring/SKILL.md`. If it touches the scorecard,
 read `.agents/skills/readiness-assessment/SKILL.md`. If it touches the
+supplier data audit, read `.agents/skills/data-audit/SKILL.md`. If it touches the
 PDF or the report layout, read `.agents/skills/report-generation/SKILL.md`.
 
 ---
@@ -57,6 +58,9 @@ app/
       pdf.ts            # jsPDF-based PDF export
       share-link.ts     # URL state encode/decode
       validation.ts     # Per-step intake validation
+      data-audit.ts     # Supplier data audit (weights in data-audit-config.json)
+      data-audit-report.ts   # One-page HTML report for the audit
+      synthetic-supplier.ts  # Made-up ERP/MES exports with an answer key
       __tests__/        # Vitest tests for everything in lib/
     pages/              # One page per route
     components/
