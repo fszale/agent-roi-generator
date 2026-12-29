@@ -1,0 +1,70 @@
+part_number,description,material,unit_cost
+BRK-1000,Mounting bracket RR,GALV 60G,2.43
+CLP-1007,Retainer clip LH,CRS 1008,1.03
+HNG-1014,Hinge plate LH,CRS 1008,7.26
+SHD-1021,Heat shield RR,CRS 1008,7.11
+RNF-1028,Reinforcement FR,GALV 60G,6.93
+BRK-1035,Mounting bracket LH,SS 409,4.81
+CLP-1042,Retainer clip LH,HSLA 50,0.83
+HNG-1049,Hinge plate LH,HSLA 50,7.26
+SHD-1056,Heat shield RR,HSLA 50,13.03
+RNF-1063,Reinforcement LH,CRS 1008,6.00
+BRK-1070,Mounting bracket FR,GALV 60G,
+CLP-1077,Retainer clip RH,SS 409,0.89
+HNG-1084,Hinge plate RH,GALV 60G,2.95
+SHD-1091,Heat shield FR,HSLA 50,10.58
+RNF-1098,Reinforcement FR,SS 409,8.08
+BRK-1105,Mounting bracket RH,HSLA 50,5.10
+CLP-1112,Retainer clip FR,GALV 60G,0.50
+HNG-1119,Hinge plate FR,GALV 60G,2.86
+SHD-1126,Heat shield RH,HSLA 50,6.86
+RNF-1133,Reinforcement RR,HSLA 50,4.97
+BRK-1140,Mounting bracket RR,HSLA 50,1.77
+CLP-1147,Retainer clip RH,GALV 60G,0.79
+HNG-1154,Hinge plate FR,CRS 1008,6.82
+SHD-1161,Heat shield RH,HSLA 50,8.52
+RNF-1168,Reinforcement LH,CRS 1008,6.78
+BRK-1175,Mounting bracket FR,GALV 60G,4.13
+CLP-1182,Retainer clip FR,SS 409,0.74
+HNG-1189,Hinge plate LH,SS 409,3.40
+SHD-1196,Heat shield RR,SS 409,7.05
+RNF-1203,Reinforcement LH,HSLA 50,5.84
+BRK-1210,Mounting bracket FR,CRS 1008,4.94
+CLP-1217,Retainer clip RH,GALV 60G,0.79
+HNG-1224,Hinge plate RH,CRS 1008,3.49
+SHD-1231,Heat shield LH,SS 409,9.76
+RNF-1238,Reinforcement FR,SS 409,
+BRK-1245,Mounting bracket FR,HSLA 50,4.10
+CLP-1252,Retainer clip FR,GALV 60G,0.70
+HNG-1259,Hinge plate RH,SS 409,6.78
+SHD-1266,Heat shield RR,GALV 60G,8.61
+RNF-1273,Reinforcement RR,SS 409,10.44
+BRK-1280,Mounting bracket RR,HSLA 50,3.48
+CLP-1287,Retainer clip LH,HSLA 50,0.60
+HNG-1294,Hinge plate RH,CRS 1008,
+SHD-1301,Heat shield FR,GALV 60G,11.86
+RNF-1308,Reinforcement RH,HSLA 50,8.39
+BRK-1315,Mounting bracket RH,CRS 1008,4.29
+CLP-1322,Retainer clip FR,GALV 60G,0.68
+HNG-1329,Hinge plate RH,GALV 60G,
+SHD-1336,Heat shield RR,SS 409,13.41
+RNF-1343,Reinforcement RR,CRS 1008,10.17
+BRK-1350,Mounting bracket LH,SS 409,5.14
+CLP-1357,Retainer clip LH,SS 409,1.13
+HNG-1364,Hinge plate FR,CRS 1008,6.37
+SHD-1371,Heat shield LH,SS 409,8.41
+RNF-1378,Reinforcement FR,GALV 60G,5.42
+BRK-1385,Mounting bracket LH,SS 409,4.12
+CLP-1392,Retainer clip FR,HSLA 50,0.95
+HNG-1399,Hinge plate FR,HSLA 50,7.34
+SHD-1406,Heat shield LH,SS 409,10.91
+RNF-1413,Reinforcement RH,HSLA 50,
+BRK-1420,Mounting bracket RH,GALV 60G,2.63
+CLP-1427,Retainer clip FR,SS 409,0.47
+HNG-1434,Hinge plate RR,HSLA 50,8.40
+SHD-1441,Heat shield FR,SS 409,12.17
+SHD 1161,HEAT SHIELD RH,HSLA 50,8.52
+BRK 1210,MOUNTING BRACKET FR,CRS 1008,4.94
+BRK 1105,MOUNTING BRACKET RH,HSLA 50,5.10
+SHD 1371,HEAT SHIELD LH,SS 409,8.41
+BRK 1420,MOUNTING BRACKET RH,GALV 60G,2.63

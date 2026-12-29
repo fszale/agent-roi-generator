@@ -1,0 +1,55 @@
+{
+  "dimensions": {
+    "reasons": { "label": "Reasons you can act on", "weight": 2.5, "zeroAt": 0.5 },
+    "linked": { "label": "Records match across files", "weight": 2.5, "zeroAt": 0.4 },
+    "complete": { "label": "Nothing key left blank", "weight": 2.0, "zeroAt": 0.3 },
+    "valid": { "label": "Numbers and dates make sense", "weight": 1.5, "zeroAt": 0.15 },
+    "unique": { "label": "No double entries", "weight": 1.5, "zeroAt": 0.15 }
+  },
+  "stageThresholds": { "ready": 80, "usable": 60, "cleanup": 40 },
+  "limits": { "maxStopHours": 12, "daysPerMonth": 30.4 },
+  "assumptions": {
+    "laborRatePerHour": 45,
+    "chasedShareLow": 0.3,
+    "chasedShareHigh": 0.7,
+    "fixHoldsShare": 0.8,
+    "projectSetupHours": 8,
+    "hoursPerRuleFix": 3,
+    "hoursPerProcessFix": 6,
+    "minutesPerReviewedRecord": 5
+  },
+  "issues": {
+    "scrap-vague-reason": { "dimension": "reasons", "file": "scrap", "minutes": 6, "fix": "process" },
+    "stop-vague-reason": { "dimension": "reasons", "file": "downtime", "minutes": 6, "fix": "process" },
+    "reason-spelling": { "dimension": "reasons", "file": "scrap", "minutes": 1, "fix": "rule" },
+    "part-format": { "dimension": "linked", "file": "scrap", "minutes": 3, "fix": "rule" },
+    "machine-name": { "dimension": "linked", "file": "downtime", "minutes": 2, "fix": "rule" },
+    "scrap-unknown-job": { "dimension": "linked", "file": "scrap", "minutes": 10, "fix": "review" },
+    "job-unknown-part": { "dimension": "linked", "file": "workOrders", "minutes": 10, "fix": "review" },
+    "scrap-no-job": { "dimension": "complete", "file": "scrap", "minutes": 8, "fix": "process" },
+    "job-no-good-qty": { "dimension": "complete", "file": "workOrders", "minutes": 8, "fix": "review" },
+    "part-no-cost": { "dimension": "complete", "file": "parts", "minutes": 10, "fix": "review", "standing": true },
+    "stop-no-end": { "dimension": "complete", "file": "downtime", "minutes": 6, "fix": "process" },
+    "job-bad-dates": { "dimension": "valid", "file": "workOrders", "minutes": 5, "fix": "review" },
+    "scrap-bad-qty": { "dimension": "valid", "file": "scrap", "minutes": 5, "fix": "rule" },
+    "stop-bad-duration": { "dimension": "valid", "file": "downtime", "minutes": 6, "fix": "review" },
+    "part-duplicate": { "dimension": "unique", "file": "parts", "minutes": 15, "fix": "review", "standing": true },
+    "job-duplicate": { "dimension": "unique", "file": "workOrders", "minutes": 8, "fix": "rule" },
+    "scrap-duplicate": { "dimension": "unique", "file": "scrap", "minutes": 5, "fix": "rule" }
+  },
+  "vagueReasons": ["", "OTHER", "MISC", "NA", "TBD", "UNKNOWN", "SEENOTES"],
+  "reasonAliases": {
+    "Burr": ["BURR", "BURRS", "BURRED"],
+    "Split or crack": ["SPLITORCRACK", "SPLIT", "CRACK", "CRACKED"],
+    "Wrong dimension": ["WRONGDIMENSION", "OUTOFSPEC", "OOS", "DIMS"],
+    "Surface scratch": ["SURFACESCRATCH", "SCRATCH", "SCRATCHED"],
+    "Misfeed": ["MISFEED", "MISFEEDS", "FEED"],
+    "Setup piece": ["SETUPPIECE", "SETUP", "SETUPPCS"],
+    "Die change": ["DIECHANGE", "DIECHG", "DC"],
+    "Waiting on material": ["WAITINGONMATERIAL", "NOMATL", "NOMATERIAL"],
+    "Tool wear": ["TOOLWEAR", "TOOL", "WORNTOOL"],
+    "Sensor fault": ["SENSORFAULT", "SENSOR", "SNSR"],
+    "No operator": ["NOOPERATOR", "NOOP"],
+    "Hydraulic leak": ["HYDRAULICLEAK", "HYDLEAK", "HYDRAULIC"]
+  }
+}

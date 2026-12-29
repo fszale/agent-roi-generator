@@ -21,6 +21,7 @@ agentic AI, and which workflow to ship first.
 | `AGENTS.md`                       | Top-level instructions for any AI agent (Claude, Codex, Devin, internal) working in this repo. |
 | `CLAUDE.md`                       | Claude-specific shortcuts and conventions, redirecting to `AGENTS.md`. |
 | `CONTEXT.md`                      | The "why" behind the project — strategic context, audience, voice. |
+| `demos/supplier-data-readiness/`  | A demo for auto suppliers: audits messy (made-up) ERP/MES exports and writes a one-page report. Runs with plain Node. |
 | `.agents/skills/`                 | Reusable skills (markdown SOPs) for the three core jobs: ROI scoring, report generation, readiness assessment. |
 | `.agents/workflows/`              | Step-by-step playbooks for the human-or-agent operator. |
 
